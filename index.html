@@ -57,7 +57,7 @@
   <div class="wrap">
     <span class="eyebrow reveal"><span class="dot"></span> Etalonis · the simulation, training &amp; validation environment for physical AI</span>
     <h1 class="reveal">The flight simulator for <span class="grad">any AI-powered machine</span>.</h1>
-    <p class="lede reveal">Etalonis is where autonomous AI is trained, rehearsed and validated against a fixed reference standard — the <em>étalon</em> — before it ever runs on a real machine. A platform-agnostic digital-twin sandbox that runs thousands of scenarios a day, produces the proof, and delivers the certified software and edge-AI module that runs unchanged in the field. Built by <a class="link" href="https://aimrika.com" target="_blank" rel="noopener">Aimrika</a>.</p>
+    <p class="lede reveal">Etalonis is where autonomous AI is trained, rehearsed and validated against a fixed reference standard — the <em>étalon</em> — before it ever runs on a real machine. A platform-agnostic digital-twin sandbox that runs thousands of scenarios a day, produces the proof, and delivers validated software with a proven hardware configuration to run it on, unchanged in the field. Built by <a class="link" href="https://aimrika.com" target="_blank" rel="noopener">Aimrika</a>.</p>
     <div class="btn-row reveal">
       <a href="#how" class="btn btn-primary">See how it works</a>
       <a href="#contact" class="btn btn-ghost">Request a briefing</a>
@@ -68,9 +68,9 @@
     </figure>
     <div class="stats reveal" style="margin-top:56px">
       <div class="stat"><div class="n">1,000s / day</div><div class="l">scenarios run in simulation</div></div>
-      <div class="stat"><div class="n">~110,000</div><div class="l">labelled images across 23 model families</div></div>
-      <div class="stat"><div class="n">~95%</div><div class="l">detection accuracy achieved</div></div>
-      <div class="stat"><div class="n">GPS-denied</div><div class="l">visual navigation without satellite positioning</div></div>
+      <div class="stat"><div class="n">17</div><div class="l">in-house vision models, 22 benchmarked in total</div></div>
+      <div class="stat"><div class="n">0.947 mAP50</div><div class="l">production vessel detector on Jetson Orin Nano</div></div>
+      <div class="stat"><div class="n">4 of 5</div><div class="l">validation-ladder rungs regression-locked</div></div>
     </div>
   </div>
 </section>
@@ -98,7 +98,7 @@
     <div class="section-head reveal">
       <div class="label">What Etalonis produces</div>
       <h2>Three things, in sequence — not just a simulator.</h2>
-      <p>Etalonis doesn't stop at running a scenario. It produces the environment, the proof, and the certified thing you actually run in the field — in that order, every time.</p>
+      <p>Etalonis doesn't stop at running a scenario. It produces the environment, the proof, and the validated software you actually run in the field — in that order, every time.</p>
     </div>
     <div class="cards">
       <div class="card reveal">
@@ -112,9 +112,9 @@
         <p>Every candidate is scored against a fixed reference standard — the <em>étalon</em> — on identical scenarios and identical physics. Because everything except <em>who is acting</em> is held constant, every difference in outcome is attributable to the agent alone. The result is comparable, reproducible and auditable. See the full method below.</p>
       </div>
       <div class="card reveal">
-        <div class="role">03 · Product — certified software + hardware</div>
-        <h3>The validated agent, and the machine</h3>
-        <p>Etalonis produces the validated, deployment-ready software and the certified edge-AI compute module that runs it, unchanged, on the real machine. Flying vehicles today; ground and maritime robots next — carrying software that's already been proven, not guessed at.</p>
+        <div class="role">03 · Product</div>
+        <h3>Validated software + a proven hardware configuration</h3>
+        <p>Etalonis doesn't just grade a run — it produces validated, deployment-ready software and tells you exactly which edge-AI hardware configuration to run it on, benchmarked and ready to deploy unchanged on the real machine. Flying vehicles today; ground and maritime robots next — carrying software that's already been proven, not guessed at.</p>
       </div>
     </div>
   </div>
@@ -158,40 +158,51 @@
         </ul>
       </div>
       <div class="etalon-viz reveal">
-        <div class="row"><span>// validation run</span><span class="ok">PASS</span></div>
-        <div class="row"><span>etalon · track error</span><span>1.00×</span></div>
-        <div class="row"><span>agent · track error</span><span class="ok">0.94×</span></div>
-        <div class="row"><span>degraded-sensor recovery</span><span class="ok">✓</span></div>
-        <div class="row"><span>sim-to-real gap</span><span>measured</span></div>
-        <div class="row"><span>reproducible</span><span class="ok">100 / 100</span></div>
+        <div class="row"><span>// validation run</span><span></span></div>
+        <div class="row"><span>vessel detector · mAP50</span><span class="ok">0.947</span></div>
+        <div class="row"><span>DeepStream inference</span><span class="ok">63.7 FPS</span></div>
+        <div class="row"><span>end-to-end (Jetson Orin Nano)</span><span class="ok">39.9 FPS</span></div>
+        <div class="row"><span>ladder rungs regression-locked</span><span class="ok">4 / 5</span></div>
         <div class="row"><span>verdict</span><span class="ok">validated</span></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===== WHY THIS MATTERS — REGULATORY CASE STUDY ===== -->
+<!-- ===== WHY THIS MATTERS — STANDARDS WE TEST AND VALIDATE AGAINST ===== -->
 <section id="why">
   <div class="wrap">
-    <div class="split">
-      <div class="reveal">
-        <div class="label">Why this matters · a real example</div>
-        <h2>One licence. A thousand flights. Months, not minutes.</h2>
-        <p style="color:var(--muted);margin-top:16px">Under EU drone regulation (2019/947), a drone over 25kg — or flying beyond visual line of sight, above 120m, or over people — leaves the lightly-regulated "Open" category and needs a full risk assessment (SORA) and, at the top end, an EASA Design Verification Report or Type Certificate: a process comparable in scope to certifying a manned aircraft.</p>
-        <p style="color:var(--muted);margin-top:12px">Getting an autonomous system to operate reliably — and safely alongside other autonomous systems, not just in isolation — plausibly needs on the order of <strong>a thousand times more validation iterations</strong> than a human operator would ever need. Flying a real 25kg+ drone a thousand times to prove one software change isn't just slow: for most operators, it isn't legally possible before the first flight has even cleared its own paperwork.</p>
-        <ul>
-          <li><strong>Simulation isn't an optimisation of this process — it's the only way through it.</strong> Etalonis runs the equivalent of a thousand real flights, across weather, failure modes and multi-agent interactions, inside a digital twin, in minutes.</li>
-          <li><strong>The compliance evidence is a by-product, not a separate task.</strong> A validation run inside Etalonis generates exactly the evidence a SORA or Design Verification submission asks for.</li>
-        </ul>
-      </div>
-      <div class="etalon-viz reveal">
-        <div class="row"><span>// regulatory reality</span><span>SORA / Type Cert</span></div>
-        <div class="row"><span>real flights needed</span><span>~1,000×</span></div>
-        <div class="row"><span>one physical flight</span><span>hours – days</span></div>
-        <div class="row"><span>1,000 runs in Etalonis</span><span class="ok">minutes – hours</span></div>
-        <div class="row"><span>compliance evidence</span><span class="ok">generated automatically</span></div>
-        <div class="row"><span>verdict</span><span class="ok">validated, before the first real flight</span></div>
-      </div>
+    <div class="section-head reveal">
+      <div class="label">Why this matters · the standards we test and validate against</div>
+      <h2>Evidence that integrators and regulators can use.</h2>
+      <p>Robots, vehicles, vessels and aircraft that work near people need evidence that their AI is
+      accurate and robust on the hardware it actually runs on. The rules for that evidence are being
+      written now. Every Etalonis validation run is designed to produce it, following the relevant parts
+      of these standards. We follow them; we do not claim certification against them.</p>
+    </div>
+    <div class="table-card reveal">
+      <table>
+        <thead><tr><th>Standard</th><th>How we use it</th></tr></thead>
+        <tbody>
+          <tr><td>Machinery Regulation (EU) 2023/1230 (applies from 20 January 2027) and EN ISO 10218-2:2025</td><td>The requirements for AI-enabled machinery and collaborative robot applications. Integrators must show their AI performs; we produce that evidence.</td></tr>
+          <tr><td>ISO/IEC TR 5469</td><td>AI is not declared a safety function. Protection of persons stays with certified safety devices; our detectors supply the recall and latency evidence. Evidence, not certification.</td></tr>
+          <tr><td>AI Act Art. 15</td><td>Accuracy and robustness expectations for AI systems, measured per model and per hardware tier.</td></tr>
+          <tr><td>prEN 18281 (draft)</td><td>Computer-vision accuracy evaluation. We follow its object-detection parts now.</td></tr>
+          <tr><td>prEN 18229-4 / -5 (draft)</td><td>Accuracy and robustness of AI systems.</td></tr>
+          <tr><td>ISO/IEC TR 24029-1</td><td>Robustness assessment of neural networks.</td></tr>
+          <tr><td>ISO/IEC 5338 and ISO/IEC 5259</td><td>AI-system lifecycle and data quality, followed in their relevant parts for verification and data quality.</td></tr>
+          <tr><td>MLPerf Inference (edge) methodology</td><td>Our scoring discipline: a fixed reference model, a fixed test set and an accuracy-retention floor. Not an MLPerf submission.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="reveal" style="margin-top:48px;max-width:760px">
+      <div class="label">One example among several · aviation</div>
+      <p style="color:var(--muted);margin-top:12px">The same logic applies in aviation. Under EU drone
+      regulation (2019/947), a drone over 25&nbsp;kg, or one flying beyond visual line of sight, above
+      120&nbsp;m or over people, needs a full risk assessment (SORA) and, at the top end, an EASA design
+      verification. Proving a single software change by flying a real aircraft many times over is slow,
+      and often not permitted before the first flight is cleared. Etalonis is designed to run those
+      iterations in a digital twin first and to record the evidence as it goes.</p>
     </div>
   </div>
 </section>
@@ -204,59 +215,52 @@
     <div class="section-head reveal">
       <div class="label">Proven today, not promised</div>
       <h2>The engineering foundation already exists.</h2>
-      <p>Etalonis is not a concept — it is running infrastructure, proven first on a flying-vehicle platform, generalising to ground and maritime robots as the roadmap extends.</p>
+      <p>Etalonis is not a concept — it is running infrastructure: a validation ladder from simulation to software-in-the-loop to hardware-in-the-loop on production edge hardware, with every run scored against a reference result. Proven first on an aerial platform, the same method applies to ground, maritime and industrial robots.</p>
     </div>
     <div class="stats reveal">
-      <div class="stat"><div class="n">24</div><div class="l">trained AI models across 9 architecture variants</div></div>
-      <div class="stat"><div class="n">0.947 mAP50</div><div class="l">production maritime detection, live 24/7 on Jetson Orin Nano</div></div>
-      <div class="stat"><div class="n">Closed-loop</div><div class="l">object-detection-and-localization pipeline on embedded hardware</div></div>
-      <div class="stat"><div class="n">GPS-denied</div><div class="l">visual place recognition for navigation without satellite positioning</div></div>
-    </div>
-    <div class="cards" style="margin-top:32px">
-      <div class="card reveal">
-        <div class="role">Visual Place Recognition</div>
-        <h3>GPS-denied navigation</h3>
-        <p>GPS can be denied, jammed or simply unavailable — indoors, in urban canyons, in contested environments. The agent localises itself from what it sees, not from satellite positioning, and this has been proven where positioning is denied, degraded or spoofed.</p>
-      </div>
-      <div class="card reveal">
-        <div class="role">Multi-agent coordination</div>
-        <h3>Fleets, not just one machine</h3>
-        <p>Testing machines jointly — not just individually — is the harder and more realistic problem, and it is one that physical trials essentially cannot do at any useful scale. In simulation, fleets learn to coordinate safely before a single real deployment.</p>
-      </div>
-      <div class="card reveal">
-        <div class="role">Sim-to-real gap</div>
-        <h3>Measured, not hidden</h3>
-        <p>One scoring harness runs both simulation and reality, so the gap between them is a number you track down over time — not a number you avoid publishing. Honesty by design: we never ship what we have not measured.</p>
-      </div>
+      <div class="stat"><div class="n">17</div><div class="l">in-house vision models — detection, classification and semantic segmentation (YOLO11 and YOLO26 at sizes n to x, plus a DeepLabV3+ segmenter)</div></div>
+      <div class="stat"><div class="n">22</div><div class="l">detectors and classifiers benchmarked — 16 of our own and 6 vendor/pretrained models</div></div>
+      <div class="stat"><div class="n">0.947 mAP50</div><div class="l">2-class vessel detector (YOLO11m) — 63.7 FPS DeepStream inference and 39.9 FPS end-to-end on Jetson Orin Nano</div></div>
+      <div class="stat"><div class="n">4 of 5</div><div class="l">validation-ladder rungs regression-locked, up to hardware-in-the-loop with real video injection</div></div>
     </div>
     <div class="table-card reveal" style="margin-top:32px">
       <table>
         <thead><tr><th>Capability</th><th>What it means in practice</th></tr></thead>
         <tbody>
-          <tr><td>Visual Place Recognition (VPR)</td><td>The agent localises itself from what it sees, not from GPS — proven where satellite positioning is denied, degraded or spoofed.</td></tr>
-          <tr><td>Multi-agent rehearsal</td><td>Fleets of machines learn to coordinate — the joint-and-safe operation real-world trials can rarely afford to test at scale.</td></tr>
-          <tr><td>Sim-to-real gap, measured</td><td>One scoring harness runs both simulation and reality, so the gap between them is a measured number, not a hope.</td></tr>
-          <tr><td>Platform-agnostic</td><td>Built on a flying-vehicle platform first; the same environment, methodology and edge-compute architecture generalise to ground and maritime robots.</td></tr>
+          <tr><td>Host-to-device gap, measured</td><td>The same scoring runs on the training host and on
+          the edge device, so the accuracy lost between them is a measured number, not a hope.</td></tr>
+          <tr><td>Cross-stack benchmarking</td><td>Each model is compared across sizes, architecture
+          generations, devices and software stacks (TensorRT/DeepStream, ONNX Runtime). An external
+          ROS 2 / Docker autonomy stack has been benchmarked on our own Jetson hardware.</td></tr>
+          <tr><td>Platform-agnostic</td><td>Built on an aerial platform first; the same methodology and
+          edge-compute architecture apply to ground, maritime and industrial robots.</td></tr>
+          <tr><td>Hardware right-sizing</td><td>We don't just validate the AI — we tell you what to run
+          it on. Each workload is matched to the cheapest, lowest-power hardware tier that still clears
+          its performance bar — from a Raspberry Pi 5, through the full NVIDIA Jetson family, up to
+          NVIDIA DGX Spark-class compute — instead of over-provisioning every machine.</td></tr>
         </tbody>
       </table>
     </div>
+    <p class="reveal" style="color:var(--muted);margin-top:20px"><strong>On the roadmap, not yet
+    demonstrated:</strong> visual place recognition (localisation from what the machine sees, without
+    satellite positioning) and multi-agent rehearsal at fleet scale.</p>
 
     <div class="section-head reveal" style="margin-top:64px">
       <div class="label">Hardware tiers, measured</div>
-      <h3>The full edge-to-server spectrum — today, not on a roadmap slide.</h3>
-      <p>We run the same models across the real hardware spectrum, measure them, and tell you which tier actually earns its cost for your workload. Four tiers are operational today (13–100 TOPS); three more are in active integration.</p>
+      <h3>The full edge-to-server spectrum, owned — and measured tier by tier.</h3>
+      <p>We run the same models across the real hardware spectrum, measure them, and tell you which tier actually earns its cost for your workload. Every tier listed is owned outright. Two are operational today — Jetson Orin Nano Super and Jetson Orin NX, benchmarking production models; the rest are procured and not yet connected for benchmarking.</p>
     </div>
     <div class="table-card reveal">
       <table>
         <thead><tr><th>Tier</th><th>Device</th><th>Performance</th><th>Status</th></tr></thead>
         <tbody>
-          <tr><td>Entry</td><td>Raspberry Pi 5 + Hailo-8L accelerator (~€70 accelerator)</td><td>13 TOPS</td><td>Operational</td></tr>
-          <tr><td>Entry+</td><td>Raspberry Pi 5 + Hailo-8 accelerator</td><td>26 TOPS</td><td>Operational</td></tr>
+          <tr><td>Entry</td><td>Raspberry Pi 5 + Hailo-8L accelerator (~€70 accelerator)</td><td>13 TOPS</td><td>Procured, not yet connected</td></tr>
+          <tr><td>Entry+</td><td>Raspberry Pi 5 + Hailo-8 accelerator</td><td>26 TOPS</td><td>Procured, not yet connected</td></tr>
           <tr><td>Mid</td><td>NVIDIA Jetson Orin Nano Super</td><td>67 TOPS</td><td>Operational</td></tr>
           <tr><td>High</td><td>NVIDIA Jetson Orin NX</td><td>100 TOPS</td><td>Operational</td></tr>
-          <tr><td>Efficiency</td><td>SiMa.ai Modalix</td><td>50 TOPS at 8–12 W</td><td>In integration</td></tr>
-          <tr><td>High+</td><td>NVIDIA Jetson AGX Orin 64GB</td><td>275 TOPS</td><td>In integration</td></tr>
-          <tr><td>Server-class</td><td>NVIDIA DGX Spark (Grace Blackwell)</td><td>~1 PFLOPS</td><td>In integration</td></tr>
+          <tr><td>Efficiency</td><td>SiMa.ai Modalix</td><td>50 TOPS at 8–12 W</td><td>Procured, not yet connected</td></tr>
+          <tr><td>High+</td><td>NVIDIA Jetson AGX Orin 64GB</td><td>275 TOPS</td><td>Procured, not yet connected</td></tr>
+          <tr><td>Server-class</td><td>NVIDIA DGX Spark (Grace Blackwell)</td><td>~1 PFLOPS</td><td>Procured, not yet connected</td></tr>
         </tbody>
       </table>
     </div>
@@ -264,17 +268,14 @@
       <div class="card reveal">
         <div class="role">Production · Jetson Orin Nano</div>
         <h3>Maritime detection, live 24/7</h3>
-        <p><strong>mAP50 0.947 at 47.9 FPS</strong>, serving a live, round-the-clock camera pipeline. Not a demo number — the measured output of the same pipeline we benchmark every tier with.</p>
+        <p><strong>mAP50 0.947 — 63.7 FPS DeepStream inference, 39.9 FPS end-to-end</strong>, serving a live, round-the-clock camera pipeline. Not a demo number — the measured output of the same pipeline we benchmark every tier with.</p>
       </div>
       <div class="card reveal">
         <div class="role">Validated · Jetson Orin NX</div>
         <h3>Civilian-only detection</h3>
-        <p><strong>mAP50 0.933</strong>, explicitly tested to <em>reject</em> the non-target class: a 500-image rejection test at a <strong>1.4% false-positive rate (pass)</strong>. 64 FPS with DeepStream, 47.6 FPS raw TensorRT.</p>
+        <p>Explicitly tested to <em>reject</em> the non-target class: a 500-image rejection test at a <strong>1.4% false-positive rate (pass)</strong>.</p>
       </div>
     </div>
-    <figure class="hero-viz reveal" style="margin:40px auto 0;max-width:1000px">
-      <img src="etalonis-hardware-tiers-light.png" alt="Hardware tier ladder: Raspberry Pi 5 + Hailo-8L (13 TOPS) through NVIDIA DGX Spark (~1 PFLOPS), with operational vs. in-active-integration status per tier" loading="lazy" />
-    </figure>
   </div>
 </section>
 
@@ -343,7 +344,7 @@
       <div class="reveal">
         <div class="label">Built by Aimrika</div>
         <h2>The company behind Etalonis.</h2>
-        <p style="color:var(--muted);margin-top:16px">Etalonis is built by <a class="link" href="https://aimrika.com" target="_blank" rel="noopener">Aimrika GmbH</a>, founded by Volodymyr Levykin — previously founder of a British orbital-launch company. The conviction is the same: real capability, built honestly, proven before it ships.</p>
+        <p style="color:var(--muted);margin-top:16px">Etalonis is built by <a class="link" href="https://aimrika.com" target="_blank" rel="noopener">Aimrika GmbH</a>, founded by Volodymyr Levykin — previously founder and CEO of Skyrora, the British orbital-launch company, through to its 2024 sale — ESA- and UK Space Agency-backed, with delivery inside the EU-wide MADE-3D research programme (Horizon Europe GA 101091911). The conviction is the same: real capability, built honestly, proven before it ships.</p>
         <div class="btn-row" style="margin-top:24px">
           <a href="https://aimrika.com" class="btn btn-ghost" target="_blank" rel="noopener">Visit aimrika.com →</a>
         </div>
